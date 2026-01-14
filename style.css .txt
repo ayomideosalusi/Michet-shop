@@ -1,0 +1,7 @@
+style.css
+body {
+  background: #f6f1eb;
+  color: #4b3621;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
